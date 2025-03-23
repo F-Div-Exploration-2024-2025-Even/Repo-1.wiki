@@ -42,3 +42,54 @@
 | 4         | Align Bat Before Ball Arrives| Servo-Motor Position Identifying      | Pneumatic Arm Control        | Gyroscopic Stabilization    | AI-Based Controlled Force System        |
 | 5         | Execution of Shot            | Electric Trigger Mechanism            | Hydraulic Pressure System    | Compressed Air Shot System | AI-Controlled Firing System             |
 | 6         | Indicating Process Completion| LED Indicator                         | LCD Display                  | Sound Alert System          | Dashboard Notification                   |
+
+
+
+# TEAM Number - 01
+
+## Task 1: Assign weights to the objectives
+| Objectives             | Weights |
+|------------------------|---------|
+| Safety                | 9       |
+| Ease of use           | 7       |
+| Portability          | 5       |
+| Use of standard parts | 6       |
+| Cost                 | 6       |
+
+## Task 2: Pugh Chart for 4 Alternative Designs
+
+| Design Objectives       | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|------------------------|---------|----------|----------|----------|----------|
+| Safety                | 9       | 0        | DATUM    | ( + )    | ( + )    |
+| Ease of use           | 7       | +        | DATUM    | ( ++ )   | -        |
+| Portability           | 5       | -        | DATUM    | -        | -        |
+| Use of standard parts | 6       | 0        | DATUM    | 0        | -        |
+| Cost                 | 6       | -        | DATUM    | -        | ( - )    |
+| *Score (+)*           |        |7|  | 29 | 9 |  |
+| *Score (-)*           |        | -11|  |-11 | -18 |
+| *Total*              |          | -4| 0 |18 | -9 |
+
+
+# Task 3: Justification for the Scores Given
+
+| Design No. | Objective              | Score Allocated | Justification for the Score |
+|------------|------------------------|----------------|-----------------------------------------------|
+| *1*      | Battery indicator      | 0              | No battery indicator is included, so it remains neutral. |
+|            | Ease of Use            | 7              | The foot-operated trigger makes it easier to use, requiring minimal effort. |
+|            | Portability            | -5             | The design might be bulky or require a stable base, making it harder to move. |
+|            | Use of Standard Parts  | 0              | Uses a mix of standard and non-standard parts, so no significant advantage or disadvantage. |
+|            | Cost                   | -6             | The use of additional guiding structures and materials increases the cost. |
+| *2*      | Safety                 | datum          | It is assumed to have the standard battery indicator setup as the reference. |
+|            | Ease of Use            | datum          | The usability is considered neither better nor worse than the reference. |
+|            | Portability            | datum          | Its portability is average and taken as the standard for comparison. |
+|            | Use of Standard Parts  | datum          | It likely uses common parts similar to the baseline expectation. |
+|            | Cost                   | datum          | The cost is considered neutral, meaning it aligns with the expected. |
+| *3*      | Safety                 | 9              | The design prioritizes safety by incorporating protective mechanisms. |
+|            | Ease of Use            | 7              | More user-friendly than before, likely because it's simple to operate. |
+|            | Portability            | -5             | Requires a stable setup, not easy to move. |
+|            | Use of Standard Parts  | 6              | Needs a strong frame, increasing cost. |
+| *4*      | Safety                 | 9              | High safety features, likely due to better user control, shielding, or mechanisms. |
+|            | Ease of Use            | -7             | The design is less user-friendly, possibly requiring more manual effort. |
+|            | Portability            | -5             | The design is heavy or requires a fixed installation, making it difficult to move. |
+|            | Use of Standard Parts  | -6             | Uses fewer standard parts, relying more on custom components, which increases cost. |
+|            | Cost                   | 0              | The cost is comparable to the reference design, neither significantly higher nor lower. |
