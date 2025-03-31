@@ -30,14 +30,5 @@
 | *Data*     | -          | *          |
 | *Material* | -          | -          |
 
-concept 1
-![WhatsApp Image 2025-03-30 at 21 07 56_e15f8b62](https://github.com/user-attachments/assets/aaffddab-a5ac-45a7-be5c-9cd8f824778f)
-concept 2
-![WhatsApp Image 2025-03-30 at 21 07 56_b0fc090b](https://github.com/user-attachments/assets/88a55df8-82a0-4048-983b-d46216273379)
-
-concept 3
-
-![WhatsApp Image 2025-03-30 at 21 07 55_17a8fe56](https://github.com/user-attachments/assets/915337ba-6a0c-4064-b577-bb758c5b6d1f)
-
-
-
+# FUNCTION CLUSTERING
+![WhatsApp Image 2025-03-25 at 8 36 11 PM (1)](https://github.com/user-attachments/assets/d68dbcef-348f-41a1-9ec1-a662cb819cf9)
